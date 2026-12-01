@@ -2,6 +2,10 @@
 
 > Ведение changelog начато с версии **b1.5**. Описания и архивы предыдущих версий доступны на [Playground](https://www.playground.ru/minecraft/file/minecraft_modpak_abandoned_city_2_0_v_b_1_2_l_forge_1_20_1-1856906).
 
+## v0.1.5.fix — 02.12.2026
+
+Hotfix-релиз поверх b1.5. Файлы сборки — на [Playground](https://www.playground.ru/minecraft/file/minecraft_modpak_abandoned_city_2_0_v_b_1_2_l_forge_1_20_1-1856906) и в [Releases](https://github.com/Skeltx/Abandoned-City-2.0/releases/tag/v0.1.5.fix).
+
 ## b1.5 — 22.11.2026
 
 Текущая публичная версия (на Playground — v0.1.5).
