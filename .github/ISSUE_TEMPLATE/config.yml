@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Telegram-канал автора
+    url: https://t.me/ske1tx
+    about: Быстрые вопросы, новости сборки и общение с автором
+  - name: 📥 Скачать сборку
+    url: https://www.playground.ru/minecraft/file/minecraft_modpak_abandoned_city_2_0_v_b_1_2_l_forge_1_20_1-1856906
+    about: Актуальная версия и DLC на Playground
+  - name: 📖 FAQ и установка
+    url: https://github.com/Skeltx/Abandoned-City-2.0/blob/main/docs/FAQ.md
+    about: Частые проблемы и инструкция по установке

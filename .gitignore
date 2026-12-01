@@ -1,0 +1,46 @@
+# Данные игры и тяжёлые файлы — не коммитим
+minecraft/
+saves/
+logs/
+crash-reports/
+config/
+mods/
+tacz/
+resourcepacks/
+shaderpacks/
+defaultconfigs/
+kubejs/
+coremods/
+customnpcs/
+modernmayhem/
+mod_data/
+fancymenu_data/
+local/
+data/
+schematics/
+server-resource-packs/
+.bobby/
+.cache/
+.mixin.out/
+
+# Архивы и бинарники
+*.jar
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+# Системный мусор
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Редакторы и IDE
+.vscode/
+.idea/
+*.iml
+
+# Логи и временные файлы
+*.log
+*.tmp

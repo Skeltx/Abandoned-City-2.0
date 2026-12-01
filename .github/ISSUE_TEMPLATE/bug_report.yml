@@ -1,0 +1,94 @@
+name: 🐞 Сообщение о баге
+description: Что-то сломалось, вылетает или работает неправильно
+title: "[Баг] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо за отчёт! Чем больше деталей, тем быстрее получится разобраться.
+        Перед отправкой проверьте [FAQ](https://github.com/Skeltx/Abandoned-City-2.0/blob/main/docs/FAQ.md).
+
+  - type: input
+    id: pack_version
+    attributes:
+      label: Версия сборки
+      placeholder: "b1.5"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: launcher
+    attributes:
+      label: Лаунчер
+      options:
+        - Prism Launcher
+        - TLauncher
+        - MultiMC
+        - Другой
+    validations:
+      required: true
+
+  - type: input
+    id: java
+    attributes:
+      label: Версия Java
+      placeholder: "17.0.8 (Adoptium)"
+    validations:
+      required: true
+
+  - type: input
+    id: ram
+    attributes:
+      label: Выделено ОЗУ
+      placeholder: "10 ГБ"
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Описание проблемы
+      description: Что произошло?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги воспроизведения
+      placeholder: |
+        1. Зайти в ...
+        2. Использовать ...
+        3. Игра вылетает
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Ожидаемое поведение
+      description: Как должно было работать?
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Логи
+      description: Ссылка на latest.log / crash-report или вставьте текст
+      render: shell
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Скриншоты или видео
+      description: Перетащите файлы сюда, если проблема визуальная
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Проверка
+      options:
+        - label: Я проверил FAQ и существующие Issues
+          required: true
+        - label: Я не обновлял моды вручную и не менял версии библиотек
+          required: true
