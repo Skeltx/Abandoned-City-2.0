@@ -1,10 +1,21 @@
 # Список модов
 
-Актуально для сборки **b1.5** (Minecraft 1.20.1, Forge 47.4.20).
+Актуально для сборки **b1.5 / v0.1.5.fix2** (Minecraft 1.20.1, Forge 47.4.20).
 
-> Файлы сгруппированы по папкам внутри `mods/`. Количество модов указано вместе с библиотеками и зависимостями. Всего: **276**.
+> Файлы сгруппированы по папкам внутри `mods/`. Количество модов указано вместе с библиотеками и зависимостями. Всего: **277** активных (269 в папках + 8 в корне `mods/`); ещё 1 мод лежит в `13.Off DLCs mods` и не загружается.
 
-## 1.Optimization — 18
+## Корень `mods/` — 8
+
+- `cloth-config-11.1.136-forge.jar`
+- `commandblockuioverhaul-1.1.0+mc1.20.1.jar`
+- `Connector-1.0.0-beta.49+1.20.1.jar`
+- `continuity-3.0.0+1.20.1.forge.jar`
+- `ExtraFolders-1.0.0.jar`
+- `fabric-api-0.92.6+1.11.15+1.20.1.jar`
+- `melody_forge_1.0.3_MC_1.20.1-1.20.4.jar`
+- `smoothscroll-2.2.3.1+1.20.1.jar`
+
+## 1.Optimization — 16
 
 - `BadOptimizations-2.4.1-1.20.1.jar`
 - `bobby-1.20.1_v5.0.1.jar`
@@ -16,12 +27,10 @@
 - `EasyAnvils-v8.0.2-1.20.1-Forge.jar`
 - `entityculling-forge-1.10.5-mc1.20.1.jar`
 - `fastpaintings-1.20-1.2.7.jar`
-- `FastSuite-1.20.1-5.1.2.jar`
 - `ImmediatelyFast-Forge-1.5.4+1.20.4.jar`
 - `memoryleakfix-forge-1.17+-1.1.5.jar`
 - `modelfix-1.15.jar`
 - `modernfix-forge-5.27.51+mc1.20.1.jar`
-- `netherportalfix-forge-1.20-13.0.1.jar`
 - `rrls-4.0.6.1+mc1.20.1-forge.jar`
 - `smoothboot(reloaded)-mc1.20.1-0.0.4.jar`
 
@@ -57,7 +66,7 @@
 - `WaT 0.4.0.jar`
 - `zrikons_military_armor-1.0.3-forge-1.20.1.jar`
 
-## 3. Stats and combat and movement — 16
+## 3. Stats and combat and movement — 15
 
 - `better_combat_reach_fix-1.1.0.jar`
 - `bettercombat-forge-1.9.0+1.20.1.jar`
@@ -69,7 +78,6 @@
 - `curios_for_ammo_box-1.20.1-1.2.0.jar`
 - `curios-forge-5.14.1+1.20.1.jar`
 - `default_skill_trees-1.1.jar`
-- `firstaid-1.2.8+forge1.20.1.jar`
 - `firstaid-1.20.1-1.1.jar`
 - `More sleeps 1.20.1 - 1.3.jar`
 - `ParCool-1.20.1-3.4.3.3.jar`
@@ -272,12 +280,11 @@
 - `nobz-1.3.jar`
 - `oceansdelight-1.0.2-1.20.jar`
 
-## 11. Other — 35
+## 11. Other — 34
 
 - `betterdays-1.20.1-3.3.4.5-FORGE.jar`
 - `CustomNPCs-1.20.1-GBPort-Unofficial-1.20.1.20260711.jar`
 - `doomsday_translations-1.0.7.jar`
-- `easynetheritev1.jar`
 - `ExtraQuests-1.7.0-1.20.1-Forge.jar`
 - `flashlightslot-1.0.0.jar`
 - `fzzy_config-0.7.6+1.20.1+forge.jar`
@@ -310,13 +317,11 @@
 - `YungsBetterDungeons-1.20-Forge-4.0.4.jar`
 - `YungsBetterMineshafts-1.20-Forge-4.0.4.jar`
 
-## 12. Other ADMIN — 3
+## 12. Other ADMIN — 0
 
-- `easyrecipes-1.20.1-1.1.0.jar`
-- `IBEEditor-1.20-2.2.8-forge.jar`
-- `worldedit-mod-7.2.15.jar`
+*Админ-моды (WorldEdit, IBEEditor, Easy Recipes) вынесены из публичной сборки.*
 
-## 13.Off DLCs mods — 0
+## 13.Off DLCs mods — 1 (не загружается)
 
-*Папка пуста — моды DLC отключены.*
+- `Off mods/foglooksmodernnow-1.2.1.jar` — лежит на глубине 3, Forge его не видит.
 

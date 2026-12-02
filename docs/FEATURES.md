@@ -69,7 +69,7 @@ Abandoned City 2.0 — это не просто набор модов, а поп
 ## Графика, звук и интерфейс
 
 - **Embeddium**, **ImmediatelyFast**, **Entity Culling**, **ModernFix**, **FerriteCore** — производительность.
-- **Oculus-совместимые шейдеры** в комплекте: BSL, Bliss (Chocapic13 edit), Hysteria, BSL VHS (отключены, файлы `.txt`).
+- **Шейдеры** в сборку не входят; при необходимости добавьте Oculus и шейдерпак отдельно.
 - **Ambient Sounds**, **Sound Physics Remastered**, **Presence Footsteps**, **Drip Sounds**, **Custom BGM** — атмосферный звук.
 - **Fancy Menu**, **Drippy Loading Screen** — кастомное меню и загрузка.
 - **JEI**, **Jade**, **BetterF3**, **Xaero's Minimap/World Map** — удобство.

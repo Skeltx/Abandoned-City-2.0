@@ -20,6 +20,7 @@
 <p align="center">
   <a href="https://www.playground.ru/minecraft/file/minecraft_modpak_abandoned_city_2_0_v_b_1_2_l_forge_1_20_1-1856906"><b>Скачать с Playground</b></a> ·
   <a href="https://drive.google.com/drive/folders/1WkG83zFZQ-aAV9EEuQtGs0SJgArPV4fg?usp=sharing"><b>Google Drive</b></a> ·
+  <a href="https://github.com/Skeltx/Abandoned-City-2.0/releases/latest"><b>GitHub Releases</b></a> ·
   <a href="https://t.me/ske1tx"><b>Telegram</b></a> ·
   <a href="docs/INSTALL.md"><b>Установка</b></a>
 </p>
@@ -137,7 +138,7 @@
 
 ## Благодарности
 
-Сборка использует 276 модов, карту, оружейные паки, ресурспаки и шейдеры сторонних авторов. Полный список — в [docs/CREDITS.md](docs/CREDITS.md) и [docs/MODLIST.md](docs/MODLIST.md).
+Сборка использует 277 модов, карту, оружейные паки и ресурспаки сторонних авторов. Полный список — в [docs/CREDITS.md](docs/CREDITS.md) и [docs/MODLIST.md](docs/MODLIST.md).
 
 ## Права
 
