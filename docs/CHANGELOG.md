@@ -21,7 +21,7 @@
 - TACZ Addon обновлён до 1.1.8.3: исправлен краш при синхронизации рюкзаков Sophisticated Backpacks.
 - Добавлены Dochi's Warfare 0.2.9, Ragdollified 1.1.1, PickUp Notifier и Item Highlighter (вместо Loot Journal).
 - Добавлен Aesthetic Seating 0.6.3 — скамейки, стулья, диваны, кресла, пуфы и ковры (встроенный частичный русский перевод).
-- Добавлены аддоны Farmer's Delight: Packed Up 0.5.4-beta (упаковка и хранение продуктов, добавлен русский перевод) и Create Slice & Dice 3.6.0 (автоматизация готовки через Create).
+- Добавлены аддоны Farmer's Delight: Packed Up 0.5.4-beta (упаковка и хранение продуктов, добавлен русский перевод), Create Slice & Dice 3.6.0 (автоматизация готовки через Create), Brewin' And Chewin' 3.2.1 (ферментация и сыроварение), Display Delight 1.7.0 (3D-еда и тарелки) и Farmer's Delight: Meal Mastery 1.0.2 (мастерство рецептов и кулинарный журнал).
 - Добавлен отдельный мод с двумя слотами Curios — под часы и компас.
 - Daffas Arsenal и CAPS Awim's Tactical Equipment удалены; ассортимент оружия перебалансирован.
 
