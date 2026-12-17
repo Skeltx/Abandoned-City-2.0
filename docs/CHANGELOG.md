@@ -25,7 +25,7 @@
 - Добавлен Aesthetic Seating 0.6.3 — скамейки, стулья, диваны, кресла, пуфы и ковры (встроенный частичный русский перевод).
 - Добавлены аддоны Farmer's Delight: Packed Up 0.5.4-beta (упаковка и хранение продуктов, добавлен русский перевод), Create Slice & Dice 3.6.0 (автоматизация готовки через Create), Brewin' And Chewin' 3.2.1 (ферментация и сыроварение), Display Delight 1.7.0 (3D-еда и тарелки) и Farmer's Delight: Meal Mastery 1.0.2 (мастерство рецептов и кулинарный журнал).
 - Добавлен Immersive DLC: форк First-person Model 2.8.0-parcool.6 с анимациями ParCool на теле от первого лица, камерой, следующей за головой персонажа, совместимостью с NEA/Eating Animations и скрытием только рук при удержании TaCZ/Superb Warfare; туловище и ноги остаются видны.
-- В Immersive DLC добавлен ресурспак Fast Grass + FPS Boost.
+- В Immersive DLC добавлен ресурспак Fast Grass + FPS Boost (оставлены только модели травы/дёрна; удалены несовместимый шрифт `font/default.json`, языковые файлы и титульный экран из редакции OwnVerse, вызывавшие краш `Default font failed to load`).
 - Добавлен отдельный мод с двумя слотами Curios — под часы и компас.
 - Daffas Arsenal и CAPS Awim's Tactical Equipment удалены; ассортимент оружия перебалансирован.
 
