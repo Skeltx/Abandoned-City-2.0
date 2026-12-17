@@ -13,7 +13,7 @@
 
 ## Моды
 
-Все 277 модов и библиотек перечислены в [MODLIST.md](https://github.com/Skeltx/Abandoned-City-2.0/releases/download/v0.1.5.fix2/MODLIST.md) в ассетах релиза. Права на каждый мод принадлежат его автору и распространяются по лицензии мода. Отдельная благодарность авторам ключевых модов:
+Все 307 модов и библиотек перечислены в [MODLIST.md](https://github.com/Skeltx/Abandoned-City-2.0/releases/download/v0.1.5.fix2/MODLIST.md) в ассетах релиза (список v0.1.6 будет приложен к релизу). Права на каждый мод принадлежат его автору и распространяются по лицензии мода. Отдельная благодарность авторам ключевых модов:
 
 - **Create** и аддоны — simibubi и команда Create
 - **Mekanism** — aidancbrady и команда
@@ -30,6 +30,9 @@
 - **Zombie Awareness** — Corosus
 - **Embeddium / Sodium-экосистема** — Embeddedt и команда
 - **Sinytra Connector** — Sinytra (запуск Fabric-модов на Forge)
+- **ParCool!** — alRex
+- **First-person Model** — tr7zw (основа форка Immersive DLC, лицензия tr7zw Protective License)
+- **Fast Grass + FPS Boost / Smooth Field** — Own_Studio / OwnVerse Edition
 
 ## Оружейные паки TACZ
 

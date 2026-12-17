@@ -16,12 +16,16 @@
 
 ### Оружие и бой
 - Superb Warfare обновлён до 0.8.9.2; FCP обновлён до 2.0.0; TACZ остаётся на 1.1.8-hotfix.
+- FCP 2.0.0: возвращены использование коробок с патронами и HUD резерва патронов Superb Warfare (убраны конфликтующие `AmmoSupplierItemMixin` и `AmmoCountOverlayMixin`).
 - AC20Tweaks: прочность оружия Superb по классам, осечки с ремонтом наковальней, осмотр оружия, HUD-индикаторы и совместимость с новыми версиями Superb.
+- AC20Tweaks: совместимость с Gunfire Overhaul — для оружия Superb Warfare обработчик Gunfire пропускается, поэтому выстрелы больше не ломают расход патронов и прочности; для TACZ звуки Gunfire сохранены.
 - TACZ: возвращено разбивание стекла; добавлены прострелы через деревянные двери, люки, деревянные блоки и окна Macaw's Windows с потерей 30% урона и ограничением в один блок. Урон проходит по мобам, стоящим вплотную за дверью.
 - TACZ Addon обновлён до 1.1.8.3: исправлен краш при синхронизации рюкзаков Sophisticated Backpacks.
 - Добавлены Dochi's Warfare 0.2.9, Ragdollified 1.1.1, PickUp Notifier и Item Highlighter (вместо Loot Journal).
 - Добавлен Aesthetic Seating 0.6.3 — скамейки, стулья, диваны, кресла, пуфы и ковры (встроенный частичный русский перевод).
 - Добавлены аддоны Farmer's Delight: Packed Up 0.5.4-beta (упаковка и хранение продуктов, добавлен русский перевод), Create Slice & Dice 3.6.0 (автоматизация готовки через Create), Brewin' And Chewin' 3.2.1 (ферментация и сыроварение), Display Delight 1.7.0 (3D-еда и тарелки) и Farmer's Delight: Meal Mastery 1.0.2 (мастерство рецептов и кулинарный журнал).
+- Добавлен Immersive DLC: форк First-person Model 2.8.0-parcool.6 с анимациями ParCool на теле от первого лица, камерой, следующей за головой персонажа, совместимостью с NEA/Eating Animations и скрытием только рук при удержании TaCZ/Superb Warfare; туловище и ноги остаются видны.
+- В Immersive DLC добавлен ресурспак Fast Grass + FPS Boost.
 - Добавлен отдельный мод с двумя слотами Curios — под часы и компас.
 - Daffas Arsenal и CAPS Awim's Tactical Equipment удалены; ассортимент оружия перебалансирован.
 
@@ -46,6 +50,7 @@
 - Luxium заменён на Oculus + Embeddium; добавлены шейдеры Complementary Reimagined (баланс), MakeUp UltraFast (FPS), BSL (кинематографично), Photon (максимум), а также хоррор-паки HyShaders Horror и Spooklementary.
 - Better Clouds удалён; сброшены лишние настройки тумана, дождь сделан темнее и естественнее, оптимизированы снежные частицы.
 - Обновлён русский ресурспак: Malisis Doors Reborn (538 строк), MrCrayfish's Furniture (652 строки), Farmer's Respite (134 строки), а также ранее добавленные Marbled's Arsenal, LR Armor, First Aid, оружие ближнего боя, Superb Warfare, глайдеры и другие.
+- Русский ресурспак дополнен переводами для всех активных модов без русской локализации или с неполным переводом (147 неймспейсов, около 14 300 строк): ParCool, MineTraps, Meal Mastery, TaCZ Tweaks, Display Delight, Brewin' And Chewin', FCP, Survival Instinct, Modern Mayhem, Chipped и др.
 - HUD: скрыты значки активных эффектов зелий справа, убрана аура частиц вокруг игрока; PickUp Notifier возвращён вниз экрана; Highlighter сохраняет подсветку новых предметов.
 
 ### Моды и техническое

@@ -12,8 +12,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Minecraft-1.20.1-62B47A?logo=minecraft&logoColor=white" alt="Minecraft 1.20.1">
   <img src="https://img.shields.io/badge/Forge-47.4.20-EA6B1E" alt="Forge 47.4.20">
-  <img src="https://img.shields.io/badge/модов-276-4C8BF5" alt="276 модов">
-  <img src="https://img.shields.io/badge/версия-b1.5-C0392B" alt="Версия b1.5">
+  <img src="https://img.shields.io/badge/модов-307-4C8BF5" alt="307 модов">
+  <img src="https://img.shields.io/badge/версия-v0.1.6-C0392B" alt="Версия v0.1.6">
   <img src="https://img.shields.io/badge/статус-в%20разработке-yellow" alt="В разработке">
 </p>
 
@@ -139,7 +139,7 @@
 
 ## Благодарности
 
-Сборка использует 277 модов, карту, оружейные паки и ресурспаки сторонних авторов. Полный список — в [docs/CREDITS.md](docs/CREDITS.md) и в ассетах релиза: [MODLIST.md](https://github.com/Skeltx/Abandoned-City-2.0/releases/download/v0.1.5.fix2/MODLIST.md).
+Сборка использует 307 модов, карту, оружейные паки и ресурспаки сторонних авторов. Полный список — в [docs/CREDITS.md](docs/CREDITS.md) и в ассетах релиза: [MODLIST.md](https://github.com/Skeltx/Abandoned-City-2.0/releases/download/v0.1.5.fix2/MODLIST.md).
 
 ## Права
 
